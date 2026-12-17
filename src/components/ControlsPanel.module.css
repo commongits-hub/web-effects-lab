@@ -1,0 +1,57 @@
+.panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: 10px 20px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 7.5em 1fr auto;
+  align-items: center;
+  gap: 10px;
+  min-height: 36px;
+}
+
+.label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.value {
+  min-width: 5ch;
+  text-align: right;
+  font: 12px ui-monospace, monospace;
+  color: var(--accent);
+}
+
+.row input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+.row input[type="color"] {
+  width: 44px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: none;
+}
+
+.row input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--accent);
+}
+
+.row select {
+  min-height: 32px;
+  background: var(--bg);
+  color: var(--fg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}

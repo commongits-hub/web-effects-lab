@@ -1,0 +1,60 @@
+.view {
+  display: grid;
+  gap: 12px;
+}
+
+.stage {
+  position: relative;
+  height: clamp(260px, calc(100svh - 300px), 560px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  isolation: isolate;
+  background: #070c18;
+}
+
+.planned {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: 8px;
+  padding: 24px;
+  text-align: center;
+  color: var(--muted);
+  background: repeating-linear-gradient(135deg, #0c1424 0 14px, #0a101d 14px 28px);
+}
+
+.planned strong {
+  color: var(--fg);
+  font-size: 18px;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.toolbar button {
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--fg);
+  font: inherit;
+  cursor: pointer;
+}
+
+.toolbar button:hover {
+  border-color: var(--accent);
+}
+
+.note,
+.hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}

@@ -1,0 +1,143 @@
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.progress {
+  flex: 1;
+  max-width: 240px;
+  height: 6px;
+  border-radius: 99px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.progress span {
+  display: block;
+  height: 100%;
+  background: var(--ready);
+}
+
+.tabs,
+.groups {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.tabs button,
+.groups button {
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--fg);
+  font: inherit;
+  cursor: pointer;
+}
+
+.groups button {
+  min-height: 34px;
+  font-size: 13px;
+}
+
+.tabs button[aria-pressed="true"],
+.groups button[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #0a2728;
+  font-weight: 700;
+}
+
+.tabs small {
+  opacity: 0.65;
+  margin-left: 2px;
+}
+
+.readyOnly {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--muted);
+  min-height: 40px;
+}
+
+.grid {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  gap: 12px;
+}
+
+.card {
+  position: relative;
+  display: grid;
+  gap: 6px;
+  align-content: start;
+  height: 100%;
+  min-height: 130px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--fg);
+  text-decoration: none;
+  transition: border-color 0.14s ease, transform 0.14s ease;
+}
+
+.card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.card[data-status="planned"] {
+  opacity: 0.72;
+}
+
+.card strong {
+  font-size: 16px;
+  padding-right: 52px;
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+}
+
+.card[data-status="ready"] .badge {
+  color: #10240a;
+  background: var(--ready);
+  border-color: var(--ready);
+}
+
+.code {
+  font: 12px ui-monospace, monospace;
+  color: var(--accent);
+}
+
+.desc {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.empty {
+  color: var(--muted);
+}
